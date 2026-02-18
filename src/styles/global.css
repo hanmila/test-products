@@ -1,0 +1,139 @@
+body {
+  font-family: 'Onest', sans-serif;
+  margin: 20px;
+}
+
+.filter-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-btn {
+  font-size: 14px;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  border: 1px solid #4169E1;
+  border-radius: 3px;
+  background-color: #4169E1;
+  box-shadow:
+    0px 0px 3px 0px rgba(0, 0, 0, 0.12),
+    0px 3px 3px 0px rgba(0, 0, 0, 0.24);
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  cursor: pointer;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  height: 120px;
+  object-fit: contain;
+}
+
+h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.truncate {
+  font-size: 14px;
+
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-btn {
+  font-size: 20px;
+  border: 1px solid #FFFFFF;
+  background-color: #FFFFFF;
+  cursor: pointer;
+}
+
+.details-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  font-size: 14px;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  border: 1px solid #4169E1;
+  border-radius: 3px;
+  background-color: #4169E1;
+  box-shadow:
+    0px 0px 3px 0px rgba(0, 0, 0, 0.12),
+    0px 3px 3px 0px rgba(0, 0, 0, 0.24);
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.details-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.details-card img {
+  height: 200px;
+  object-fit: contain;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form {
+  display: grid;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input-field {
+  display: grid;
+}
+
+.form input,
+.form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.form span {
+  color: red;
+  font-size: 12px;
+}
